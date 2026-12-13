@@ -10,9 +10,10 @@
 		"R": "minecraft:rail"
 	},
 	"result": {
-		"id": "minecraft:player_head",
+		"id": "minecraft:debug_stick",
 		"count": 1,
 		"components": {
+			"minecraft:item_model": "player_head",
 			"minecraft:item_name": "Train Toy",
 			"minecraft:profile": {
 				"properties": [

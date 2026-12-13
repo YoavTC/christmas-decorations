@@ -10,7 +10,7 @@
 						"entity_type": "item_frame",
 						"slots": {
 							"contents": {
-								"items": "player_head",
+								"items": "debug_stick",
 								"predicates": {
 									"custom_data": "{christmas-decorations:{}}"
 								}

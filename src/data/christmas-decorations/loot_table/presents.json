@@ -6,11 +6,12 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:player_head",
+					"name": "minecraft:debug_stick",
 					"modifier": [
 						{
 							"type": "minecraft:set_components",
 							"components": {
+								"minecraft:item_model": "player_head",
 								"minecraft:item_name": "Presents",
 								"minecraft:profile": {
 									"properties": [

@@ -82,9 +82,10 @@ function buildRecipe(item: Item) {
 	return {
 		...item.recipe,
 		result: {
-			id: 'minecraft:player_head',
+			id: 'minecraft:debug_stick',
 			count: 1,
 			components: {
+				'minecraft:item_model': 'player_head',
 				'minecraft:item_name': formatName(item.id),
 				'minecraft:profile': {
 					properties: [{ name: 'textures', value: item.texture }],

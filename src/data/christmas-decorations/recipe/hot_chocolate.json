@@ -11,9 +11,10 @@
 		"M": "minecraft:milk_bucket"
 	},
 	"result": {
-		"id": "minecraft:player_head",
+		"id": "minecraft:debug_stick",
 		"count": 1,
 		"components": {
+			"minecraft:item_model": "player_head",
 			"minecraft:item_name": "Hot Chocolate",
 			"minecraft:profile": {
 				"properties": [

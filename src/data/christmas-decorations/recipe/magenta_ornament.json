@@ -10,9 +10,10 @@
 		"M": "minecraft:magenta_stained_glass_pane"
 	},
 	"result": {
-		"id": "minecraft:player_head",
+		"id": "minecraft:debug_stick",
 		"count": 1,
 		"components": {
+			"minecraft:item_model": "player_head",
 			"minecraft:item_name": "Magenta Ornament",
 			"minecraft:profile": {
 				"properties": [
