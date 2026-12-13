@@ -148,7 +148,7 @@
 			}
 		},
 
-		"hitbox": [0.5, 1],
+		"hitbox": [0.5, 0.5],
 		"placement": "wall",
 
 		"author": "Daniya",

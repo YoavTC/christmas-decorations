@@ -24,7 +24,7 @@
 									"christmas-decorations": {
 										"id": "christmas_wreath",
 										"width": 0.5,
-										"height": 1,
+										"height": 0.5,
 										"placement": "wall"
 									}
 								}
