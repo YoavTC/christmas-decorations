@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:generic",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:player_head",
+					"modifier": [
+						{
+							"type": "minecraft:set_components",
+							"components": {
+								"minecraft:item_name": "Gingerbread Men",
+								"minecraft:profile": {
+									"properties": [
+										{
+											"name": "textures",
+											"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzAwMjFmYzg1YzAzOGZmYTE0MGQyMDliMDZkYjQzNTc2NmIyZGFjYjE4OTk2YmE3N2U5NTVjMWI0OWRjMTkwYiJ9fX0="
+										}
+									]
+								},
+								"minecraft:custom_data": {
+									"christmas-decorations": {
+										"id": "gingerbread_men",
+										"width": 0.75,
+										"height": 0.3,
+										"placement": "floor"
+									}
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

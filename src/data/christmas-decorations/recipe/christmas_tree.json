@@ -1,0 +1,35 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"#S#",
+		"###"
+	],
+	"key": {
+		"#": "minecraft:snowball",
+		"S": "minecraft:spruce_sapling"
+	},
+	"result": {
+		"id": "minecraft:player_head",
+		"count": 1,
+		"components": {
+			"minecraft:item_name": "Christmas Tree",
+			"minecraft:profile": {
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2NlMmEyMWM0MTRkOGM5ZGMzMTZiNjQ4N2JjYmQxZTA5OGM4ZWM4MDhhYjYyNmUwZDUxMGM3NjMyM2U5YTEzYiJ9fX0="
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"christmas-decorations": {
+					"id": "christmas_tree",
+					"width": 1,
+					"height": 2,
+					"placement": "floor"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,1 @@
+schedule function christmas-decorations:give_all_recipes 5s

@@ -1,0 +1,20 @@
+{
+	"criteria": {
+		"on_hit": {
+			"trigger": "player_hurt_entity",
+			"conditions": {
+				"entity": {
+					"type": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "interaction",
+						"nbt": "{Tags:[\"christmasdeco_interaction\"]}"
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "christmas-decorations:_events/on_hit"
+	}
+}

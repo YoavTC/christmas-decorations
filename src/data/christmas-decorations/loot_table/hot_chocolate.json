@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:generic",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:player_head",
+					"modifier": [
+						{
+							"type": "minecraft:set_components",
+							"components": {
+								"minecraft:item_name": "Hot Chocolate",
+								"minecraft:profile": {
+									"properties": [
+										{
+											"name": "textures",
+											"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc5NzU5MWE5MTdmYjRjNmJhMGU5OTlmNzUzZDM0NWY2ZDcwYzU2NmJiOWJlZTBhYTczZTE5MTM2N2I4OTA5ZiJ9fX0="
+										}
+									]
+								},
+								"minecraft:custom_data": {
+									"christmas-decorations": {
+										"id": "hot_chocolate",
+										"width": 0.5,
+										"height": 0.5,
+										"placement": "floor"
+									}
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"criteria": {
+		"on_place": {
+			"trigger": "player_interacted_with_entity",
+			"conditions": {
+				"entity": {
+					"type": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "item_frame",
+						"slots": {
+							"contents": {
+								"items": "player_head",
+								"predicates": {
+									"custom_data": "{christmas-decorations:{}}"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "christmas-decorations:_events/on_place"
+	}
+}

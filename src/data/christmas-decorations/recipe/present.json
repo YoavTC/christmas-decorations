@@ -1,0 +1,36 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"RYR",
+		"Y#Y",
+		"RYR"
+	],
+	"key": {
+		"#": "minecraft:chest",
+		"Y": "minecraft:yellow_wool",
+		"R": "minecraft:red_wool"
+	},
+	"result": {
+		"id": "minecraft:player_head",
+		"count": 1,
+		"components": {
+			"minecraft:item_name": "Present",
+			"minecraft:profile": {
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI5MTljNjczMTdjNzY3ODQzOGZmNTIwYzk4ZGRlMGUzYjRkNjg3NjljODkzOGE1YTNkZTI5NjhlZGZjNzMxNCJ9fX0="
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"christmas-decorations": {
+					"id": "present",
+					"width": 1,
+					"height": 1,
+					"placement": "floor"
+				}
+			}
+		}
+	}
+}

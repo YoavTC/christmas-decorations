@@ -1,0 +1,8 @@
+name: christmas-decorations
+description: Christmas Decorations
+author: Yoav TC
+
+data_pack:
+  pack_format: 129
+  load:
+    - src

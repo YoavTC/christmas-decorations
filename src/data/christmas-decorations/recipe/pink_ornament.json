@@ -1,0 +1,35 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"PPP",
+		"P#P",
+		"PPP"
+	],
+	"key": {
+		"#": "minecraft:glowstone_dust",
+		"P": "minecraft:pink_stained_glass_pane"
+	},
+	"result": {
+		"id": "minecraft:player_head",
+		"count": 1,
+		"components": {
+			"minecraft:item_name": "Pink Ornament",
+			"minecraft:profile": {
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdmNWMzMGExMTdlZThhZTgwYzc4NThhYzQyYzY3YjJiYmU1ZTYwMGE2MGNlZWFhMjgxN2Y4NjJkZDg5MzMzZCJ9fX0="
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"christmas-decorations": {
+					"id": "pink_ornament",
+					"width": 0.6,
+					"height": 0.6,
+					"placement": "ceiling"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,1 @@
+$function christmas-decorations:spawn/wall/$(id)

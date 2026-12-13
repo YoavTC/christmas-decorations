@@ -1,0 +1,36 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"#G#",
+		"###",
+		"B B"
+	],
+	"key": {
+		"#": "minecraft:oak_leaves",
+		"B": "minecraft:bell",
+		"G": "minecraft:glowstone"
+	},
+	"result": {
+		"id": "minecraft:player_head",
+		"count": 1,
+		"components": {
+			"minecraft:item_name": "Christmas Wreath",
+			"minecraft:profile": {
+				"properties": [
+					{
+						"name": "textures",
+						"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWUzOTI0OGIzNDFjODdjZTNlNDI5NGFjMjE0YzZmNzQ0Njg4ODljYjEyNzNhZTc0MTI5MDZmZDI4ZGIwOTdlOCJ9fX0="
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"christmas-decorations": {
+					"id": "christmas_wreath",
+					"width": 0.5,
+					"height": 1,
+					"placement": "wall"
+				}
+			}
+		}
+	}
+}
